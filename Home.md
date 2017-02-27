@@ -6,7 +6,6 @@ The core feature of this app is routing. This is done and tested properly. If yo
 TODO'S:
 - Add better error handling logic
 - Enable hot reloading or recompile everything on change so that local development is not a pain
-- Make some of the commands work in windows
 - Make test work
 
 
